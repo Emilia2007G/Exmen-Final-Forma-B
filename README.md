@@ -11,7 +11,7 @@
 9.C
 10.B
 11.B
-12.A
+12.B
 13.B
 14.B
 15.B
@@ -40,6 +40,6 @@ Una manera de evitar que esto ocurra yo siempre ponia al inicio que es lo que de
  una clase contiene atributos y metodos los cuales se dan a los objetos 
 
 
-  ¿Cual es la diferencia entre un atributo y un metodo
+¿Cual es la diferencia entre un atributo y un metodo
 en una clase?
-L a difernecia es que los atributos son datos del objeto y los metodos son las acciones que este objeto va a tener.
+La difernecia es que los atributos son datos del objeto y los metodos son las acciones que este objeto va a tener.
