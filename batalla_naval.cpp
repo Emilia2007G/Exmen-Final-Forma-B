@@ -146,7 +146,7 @@ int main(){
         } else if (opcion == 3) {
             cout << "Juego terminado"<<endl;
         } else {
-            cout << "Opcion no valida. Intente de nuevo."<<endl;
+            cout << "Opcion no valida."<<endl;
         }
     }
 
